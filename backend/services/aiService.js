@@ -19,7 +19,7 @@ const runAI = async (prompt, base64Image = null, mimeType = 'image/jpeg') => {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        model: 'qwen3-vl:8b',
+        model: 'qwen3.5:4b',
         messages: [message],
         format: 'json',
         stream: false,
