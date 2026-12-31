@@ -1,13 +1,13 @@
 import express from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
-import connectDB from './config/db.js';
+import {connectDB} from './config/db.js';
 import userRoutes from './routes/userRoutes.js';
 import wardrobeRoutes from './routes/wardrobeRoutes.js';
 
 dotenv.config();
 
-if (process.env.MONGODB_URI) {
+if (process.env.DATABASE_URL) {
   connectDB();
 }
 
